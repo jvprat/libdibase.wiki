@@ -25,3 +25,7 @@ This is a list of known versions of the Disney Infinity base, mostly taken from 
   - IC: 10749A-8032385
   - Model: INF-8032385 for Xbox 360
   - N31039
+- Info from Windows:
+  - Description: Disney Infinity Reader
+  - Class=FF Subclass=5D
+  - VID 24C6 PID FA00 REV 0100 F538DE23
