@@ -1,13 +1,13 @@
 This is a list of known versions of the Disney Infinity base, mostly taken from the [Disney Infinity Fandom wiki](https://disneyinfinity.fandom.com/wiki/Disney_Infinity_Base):
 
-| Model INF# | Platforms | Notes |
-| --- | --- | --- |
-| 8032386? | Wii, Wii U, PlayStation 3 and PlayStation 4 |
-| 8032385 | Xbox 360 |
-| 8037059 | Xbox One |
-| | Apple TV (4th generation) | Black color, Bluetooth (USB too? compatible with Wii(U)&PS3-4?) |
-| | Nintendo 3DS | Space for only one figure, battery-powered, connects via infrared |
-| 8039228 | PlayStation Vita | Space for only one figure |
+| Model INF# | Platforms | Connection | Spaces for figures | Notes |
+| --- | --- | --- | --- | --- |
+| 8032386? | Wii, Wii U, PlayStation 3 and PlayStation 4 | USB | 2 |
+| 8032385 | Xbox 360 | USB | 2 |
+| 8037059 | Xbox One | USB | 2 |
+| | Apple TV (4th generation) | Bluetooth & USB | 2 | Black color, compatible with 8032386 |
+| | Nintendo 3DS | Infrared | 1 |
+| 8039228 | PlayStation Vita | Bluetooth | 1 |
 
 # 8032386?
 - Sold in:
