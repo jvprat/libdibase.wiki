@@ -27,5 +27,5 @@ This is a list of known versions of the Disney Infinity base, mostly taken from 
   - N31039
 - Info from Windows:
   - Description: Disney Infinity Reader
-  - Class=FF Subclass=5D
+  - Class=FF Subclass=5D Prot=01
   - VID 24C6 PID FA00 REV 0100 F538DE23
