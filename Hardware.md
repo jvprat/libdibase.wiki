@@ -20,6 +20,10 @@ This is a list of known versions of the Disney Infinity base, mostly taken from 
   - IC: 10749A-8032385
   - Model: INF-8032386
   - N31039
+- Info from Windows:
+  - Description: Disney Infinity Reader
+  - [Class=03 SubClass=00 Prot=00](https://usb-ids.gowdy.us/read/UC/03/00/00) USB HID
+  - VID 0E6F PID=0129 REV=0200 F6CC28993730
 
 # 8032385
 - Sold in:
@@ -36,4 +40,4 @@ This is a list of known versions of the Disney Infinity base, mostly taken from 
 - Info from Windows:
   - Description: Disney Infinity Reader
   - Class=FF Subclass=5D Prot=01
-  - VID 24C6 PID FA00 REV 0100 F538DE23
+  - [VID=24C6 PID=FA00](https://usb-ids.gowdy.us/read/UD/24c6/fa00) REV=0100 F538DE23
