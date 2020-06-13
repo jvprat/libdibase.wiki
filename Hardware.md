@@ -25,16 +25,17 @@ This is a list of known versions of the Disney Infinity base, based on the list 
   - Tracking #: W70378588 2413
 
 ## v2
-- Info from the bottom:
+- Common info from the bottom:
   - V10.03
   - COFETEL: RCPDIIN13-0977
-  - Tracking #: W70378588 4113
 
-## v3
+### v2.1
 - Info from the bottom:
-  - V10.03
-  - COFETEL: RCPDIIN13-0977
   - Tracking #: W70378588 2713
+
+### v2.2
+- Info from the bottom:
+  - Tracking #: W70378588 4113
 
 # 8032385
 - Platform: Xbox 360
