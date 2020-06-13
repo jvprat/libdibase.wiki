@@ -6,7 +6,7 @@ This is a list of known versions of the Disney Infinity base, mostly taken from 
 | 8032385 | Xbox 360 | USB | 2 |
 | 8032386 | Wii, Wii U, PlayStation 3 and PlayStation 4 | USB | 2 |
 | 8037059 | Xbox One | USB | 2 |
-| 8039228 | PlayStation Vita | Bluetooth | 1 |
+| 8039228 | PlayStation Vita | Bluetooth & USB | 1 |
 | | Apple TV (4th generation) | Bluetooth & USB | 2 | Black color, compatible with 8032386 via USB |
 
 # 8032383
