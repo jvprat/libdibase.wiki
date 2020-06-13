@@ -10,62 +10,53 @@ This is a list of known versions of the Disney Infinity base, mostly taken from 
 | | Apple TV (4th generation) | Bluetooth & USB | 2 | Black color, compatible with 8032386 via USB |
 
 # 8032383
+- Platform: Nintendo 3DS
 - Seen on eBay
-- Info from the bottom:
+- Common info from the bottom:
   - DISNEY INFINITY
-  - V.10.03
-  - Tracking #: W70378588 2413
   - FCC ID: QOF-8032383
   - IC: 10749A-8032383
   - Model: INF-8032383
   - N31039
 
-# 8032383
-- Seen on eBay
+## v1
 - Info from the bottom:
-  - DISNEY INFINITY
+  - V.10.03
+  - Tracking #: W70378588 2413
+
+## v2
+- Info from the bottom:
   - V10.03
   - COFETEL: RCPDIIN13-0977
   - Tracking #: W70378588 4113
-  - FCC ID: QOF-8032383
-  - IC: 10749A-8032383
-  - Model: INF-8032383
-  - N31039
 
-# 8032383
-- Seen on eBay
+## v3
 - Info from the bottom:
-  - DISNEY INFINITY
   - V10.03
   - COFETEL: RCPDIIN13-0977
   - Tracking #: W70378588 2713
-  - FCC ID: QOF-8032383
-  - IC: 10749A-8032383
-  - Model: INF-8032383
-  - N31039
 
 # 8032385
+- Platform: Xbox 360
+- Common info from the bottom:
+  - V9.09
+  - FCC ID: QOF-8032385
+  - IC: 10749A-8032385
+  - Model: INF-8032385 for Xbox 360
+  - N31039
+
+## v1
 - Seen on eBay
 - Info from the bottom:
   - DISNEY INFINITY
-  - V9.09
   - Tracking #: W70378588 2113
-  - FCC ID: QOF-8032385
-  - IC: 10749A-8032385
-  - Model: INF-8032385 for Xbox 360
-  - N31039
 
-# 8032385
+## v2
 - Purchased with: Disney Infinity 2.0 ToyBox Starter Pack Xbox 360
 - Info from the bottom:
   - INFINITY
-  - V9.09
   - COFETEL: RCPDIIN13-0978
   - Tracking #: W70378588 3114
-  - FCC ID: QOF-8032385
-  - IC: 10749A-8032385
-  - Model: INF-8032385 for Xbox 360
-  - N31039
 - Info from Windows:
   - Description: Disney Infinity Reader
   - Class=FF Subclass=5D Prot=01
@@ -233,25 +224,24 @@ This is a list of known versions of the Disney Infinity base, mostly taken from 
     ```
 
 # 8032386
-- Seen on eBay
-- Info from the bottom:
+- Platforms: Wii, Wii U, PlayStation 3 and PlayStation 4
+- Common info from the bottom:
   - DISNEY INFINITY
-  - Tracking #: W70378588 1013
   - FCC ID: QOF-8032386
   - IC: 10749A-8032385
   - Model: INF-8032386
   - N31039
 
-# 8032386
+## v1
+- Seen on eBay
+- Info from the bottom:
+  - Tracking #: W70378588 1013
+
+## v2
 - Purchased with: Disney Infinity Starter Pack Nintendo Wii U
 - Info from the bottom:
-  - DISNEY INFINITY
   - V9.09
   - Tracking #: W70378588 2013
-  - FCC ID: QOF-8032386
-  - IC: 10749A-8032385
-  - Model: INF-8032386
-  - N31039
 - Info from Windows:
   - Description: Disney Infinity Reader
   - [Class=03 SubClass=00 Prot=00](https://usb-ids.gowdy.us/read/UC/03/00/00) USB HID
