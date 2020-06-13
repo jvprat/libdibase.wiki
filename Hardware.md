@@ -1,4 +1,4 @@
-This is a list of known versions of the Disney Infinity base, taking the list from [Disney Infinity Fandom wiki](https://disneyinfinity.fandom.com/wiki/Disney_Infinity_Base) as the base, and enhanced with data from owned bases and pictures from eBay:
+This is a list of known versions of the Disney Infinity base, based on the list from [Disney Infinity Fandom wiki](https://disneyinfinity.fandom.com/wiki/Disney_Infinity_Base), and enhanced with data from owned bases and pictures from eBay:
 
 | Model INF# | Platforms | Connection | Spaces for figures | Notes |
 | --- | --- | --- | --- | --- |
