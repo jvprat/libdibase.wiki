@@ -339,6 +339,7 @@ This is a list of known versions of the Disney Infinity base, based on the list 
     ```
 
 # 8037059
+- Platform: Xbox One
 - Seen on eBay
 - Info from the bottom:
   - DISNEY INFINITY
@@ -351,6 +352,7 @@ This is a list of known versions of the Disney Infinity base, based on the list 
   - N31039
 
 # 8039228
+- Platform: PlayStation Vita
 - Seen on eBay
 - Info from the bottom:
   - DISNEY INFINITY
