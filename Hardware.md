@@ -50,13 +50,29 @@ This is a list of known versions of the Disney Infinity base, based on the list 
 - Seen on eBay
 - Info from the bottom:
   - DISNEY INFINITY
+
+### v1.1
+- Info from the bottom:
   - Tracking #: W70378588 2113
 
+### v1.2
+- Info from the bottom:
+  - COFETEL: RCPDIIN13-0978
+  - Tracking #: W70378588 1915
+
 ## v2
-- Purchased with: Disney Infinity 2.0 ToyBox Starter Pack Xbox 360
 - Info from the bottom:
   - INFINITY
   - COFETEL: RCPDIIN13-0978
+
+### v2.1
+- Seen on eBay
+- Info from the bottom:
+  - Tracking #: W70378588 5013
+
+## v2.2
+- Purchased with: Disney Infinity 2.0 ToyBox Starter Pack Xbox 360
+- Info from the bottom:
   - Tracking #: W70378588 3114
 - Info from Windows:
   - Description: Disney Infinity Reader
@@ -239,6 +255,24 @@ This is a list of known versions of the Disney Infinity base, based on the list 
   - Tracking #: W70378588 1013
 
 ## v2
+- Seen on eBay
+- Info from the bottom:
+  - V9.09
+  - COFETEL: RCPDIIN13-0979
+
+### v2.1
+- Info from the bottom:
+  - Tracking #: W70378588 4913
+
+### v2.2
+- Info from the bottom:
+  - Tracking #: W70378588 2914
+
+### v2.3
+- Info from the bottom:
+  - Tracking #: W70378588 3214
+
+## v3
 - Purchased with: Disney Infinity Starter Pack Nintendo Wii U
 - Info from the bottom:
   - V9.09
